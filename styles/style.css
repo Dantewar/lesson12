@@ -69,6 +69,8 @@ body {
   overflow: hidden;
 }
 
+/* Recipe Layout */
+
 .recipe {
   display: grid;
 }
@@ -105,15 +107,21 @@ body {
 /* Tablet */
 
 @media (min-width: 768px) {
+
   .recipe {
     grid-template-columns: 1fr 1fr;
+    min-height: 420px;
   }
+
 }
 
 /* Desktop */
 
 @media (min-width: 1024px) {
+
   .recipe {
     grid-template-columns: 1.1fr 1fr;
+    min-height: 520px;
   }
+
 }
